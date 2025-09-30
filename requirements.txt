@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-google-genai # For Google Gemini models
+langchain-community # For loaders and vector stores
+pypdf # For reading PDF files
+chromadb # For the vector database
+python-dotenv # For loading .env files
+tiktoken 
+psycopg2-binary # For PostgreSQL connection
